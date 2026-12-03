@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Innova Education Consultant — Mianwali | Study Abroad Consultants</title>
+<meta name="description" content="Innova Education Consultant, Mianwali campus. Study in the UK, Cyprus, USA, Canada, Australia, South Korea, China and Europe. Free counselling, university admissions, scholarships and student visa guidance. Visit us on PAF Road, Mianwali.">
+<link rel="icon" type="image/webp" href="assets/logo.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --navy:#0a2540;
+    --navy-dark:#071a2e;
+    --teal:#0e7c7b;
+    --gold:#f2b234;
+    --light:#f5f8fb;
+    --grey:#5a6b7d;
+    --border:#e2e9f0;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{font-family:'Inter',Arial,sans-serif;color:#22303e;background:#fff;line-height:1.65}
+  h1,h2,h3,h4{font-family:'Poppins',Arial,sans-serif;color:var(--navy);line-height:1.25}
+  img{max-width:100%;display:block}
+  a{text-decoration:none;color:inherit}
+  .wrap{max-width:1140px;margin:0 auto;padding:0 20px}
+
+  /* top bar */
+  .topbar{background:var(--navy-dark);color:#cfe0ef;font-size:13.5px}
+  .topbar .wrap{display:flex;justify-content:space-between;align-items:center;padding-top:8px;padding-bottom:8px;flex-wrap:wrap;gap:6px}
+  .topbar a{color:#fff;font-weight:600}
+  .topbar .tb-right span{margin-left:18px}
+
+  /* header */
+  header{background:#fff;border-bottom:1px solid var(--border);position:sticky;top:0;z-index:50}
+  header .wrap{display:flex;align-items:center;justify-content:space-between;padding-top:12px;padding-bottom:12px}
+  .brand{display:flex;align-items:center;gap:12px}
+  .brand img{height:52px;width:auto}
+  .brand .bname{font-family:'Poppins',sans-serif;font-weight:700;font-size:20px;color:var(--navy);line-height:1.15}
+  .brand .bsub{font-size:12.5px;color:var(--teal);font-weight:600;letter-spacing:.4px;text-transform:uppercase}
+  nav ul{list-style:none;display:flex;gap:26px}
+  nav a{font-weight:500;font-size:15px;color:#33475c}
+  nav a:hover{color:var(--teal)}
+  .btn{display:inline-block;padding:12px 26px;border-radius:6px;font-weight:600;font-size:15px;transition:.2s}
+  .btn-gold{background:var(--gold);color:var(--navy-dark)}
+  .btn-gold:hover{background:#e0a21f}
+  .btn-teal{background:var(--teal);color:#fff}
+  .btn-teal:hover{background:#0a6362}
+  .btn-outline{border:2px solid #fff;color:#fff}
+  .btn-outline:hover{background:#fff;color:var(--navy)}
+  .btn-head{padding:10px 20px}
+  .menu-btn{display:none;background:none;border:0;font-size:26px;color:var(--navy);cursor:pointer}
+
+  /* hero */
+  .hero{background:linear-gradient(rgba(7,26,46,.82),rgba(7,26,46,.78)),url('assets/hero.webp') center/cover no-repeat;color:#fff}
+  .hero .wrap{padding-top:88px;padding-bottom:88px;max-width:1140px}
+  .hero .kicker{color:var(--gold);font-weight:600;letter-spacing:1.5px;text-transform:uppercase;font-size:13px;margin-bottom:14px}
+  .hero h1{color:#fff;font-size:44px;max-width:640px;margin-bottom:18px}
+  .hero h1 span{color:var(--gold)}
+  .hero p{max-width:560px;font-size:17.5px;color:#dce8f3;margin-bottom:30px}
+  .hero .cta-row{display:flex;gap:14px;flex-wrap:wrap}
+  .hero .mini{margin-top:26px;font-size:14px;color:#b9cbdd}
+  .hero .mini b{color:#fff}
+
+  /* trust strip */
+  .strip{background:var(--teal);color:#fff}
+  .strip .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;padding-top:16px;padding-bottom:16px;font-weight:500;font-size:15px}
+  .strip span::before{content:"✓ ";color:var(--gold);font-weight:700}
+
+  /* sections */
+  section{padding:76px 0}
+  .sec-head{max-width:680px;margin-bottom:42px}
+  .sec-head .tag{color:var(--teal);font-weight:600;text-transform:uppercase;letter-spacing:1.2px;font-size:13px;margin-bottom:8px}
+  .sec-head h2{font-size:32px;margin-bottom:10px}
+  .sec-head p{color:var(--grey)}
+  .alt{background:var(--light)}
+
+  /* about */
+  .about-grid{display:grid;grid-template-columns:1fr 1fr;gap:46px;align-items:center}
+  .about-grid img{border-radius:10px;box-shadow:0 14px 34px rgba(10,37,64,.16)}
+  .about-txt p{color:var(--grey);margin-bottom:14px}
+  .about-txt ul{list-style:none;margin:18px 0 24px}
+  .about-txt li{padding:7px 0 7px 30px;position:relative;font-weight:500}
+  .about-txt li::before{content:"✓";position:absolute;left:0;top:7px;color:#fff;background:var(--teal);width:20px;height:20px;border-radius:50%;font-size:12px;text-align:center;line-height:20px}
+
+  /* destinations */
+  .dest-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+  .dest{border-radius:10px;overflow:hidden;position:relative;height:230px;box-shadow:0 8px 22px rgba(10,37,64,.13)}
+  .dest img{width:100%;height:100%;object-fit:cover;transition:transform .4s}
+  .dest:hover img{transform:scale(1.06)}
+  .dest .dlabel{position:absolute;left:0;right:0;bottom:0;padding:34px 16px 14px;background:linear-gradient(transparent,rgba(7,26,46,.88));color:#fff;font-family:'Poppins',sans-serif;font-weight:600;font-size:18px}
+  .dest .dlabel small{display:block;font-family:'Inter',sans-serif;font-weight:400;font-size:13px;color:#cfe0ef}
+
+  /* services */
+  .serv-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+  .serv{background:#fff;border:1px solid var(--border);border-radius:10px;padding:28px 24px;transition:.2s}
+  .serv:hover{box-shadow:0 12px 28px rgba(10,37,64,.10);transform:translateY(-3px)}
+  .serv .icon{width:52px;height:52px;border-radius:12px;background:#e8f4f4;color:var(--teal);font-size:24px;display:flex;align-items:center;justify-content:center;margin-bottom:16px}
+  .serv h3{font-size:18.5px;margin-bottom:8px}
+  .serv p{color:var(--grey);font-size:15px}
+
+  /* process */
+  .steps{display:grid;grid-template-columns:repeat(5,1fr);gap:18px}
+  .step{text-align:center;padding:10px 6px}
+  .step .num{width:56px;height:56px;margin:0 auto 14px;border-radius:50%;background:var(--navy);color:#fff;font-family:'Poppins',sans-serif;font-weight:700;font-size:21px;display:flex;align-items:center;justify-content:center;border:3px solid var(--gold)}
+  .step h3{font-size:16.5px;margin-bottom:6px}
+  .step p{color:var(--grey);font-size:14px}
+
+  /* why */
+  .why-grid{display:grid;grid-template-columns:1fr 1fr;gap:46px;align-items:center}
+  .why-grid img{border-radius:10px;box-shadow:0 14px 34px rgba(10,37,64,.16)}
+  .why-item{display:flex;gap:14px;margin-bottom:20px}
+  .why-item .tick{flex:none;width:26px;height:26px;border-radius:50%;background:var(--gold);color:var(--navy-dark);font-weight:700;text-align:center;line-height:26px;font-size:14px;margin-top:3px}
+  .why-item h3{font-size:17.5px;margin-bottom:3px}
+  .why-item p{color:var(--grey);font-size:15px}
+
+  /* faq */
+  .faq{max-width:820px}
+  details{border:1px solid var(--border);border-radius:8px;padding:16px 20px;margin-bottom:12px;background:#fff}
+  summary{font-family:'Poppins',sans-serif;font-weight:600;color:var(--navy);cursor:pointer;font-size:16.5px}
+  details p{color:var(--grey);margin-top:10px;font-size:15px}
+
+  /* contact */
+  .contact{background:var(--navy);color:#dce8f3}
+  .contact h2,.contact h3{color:#fff}
+  .contact-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:46px}
+  .c-item{margin-bottom:20px}
+  .c-item .clabel{color:var(--gold);font-weight:600;font-size:13px;text-transform:uppercase;letter-spacing:1px;margin-bottom:4px}
+  .c-item a{color:#fff;font-weight:600}
+  .contact .form-box{background:#fff;border-radius:10px;padding:30px;color:#22303e}
+  .form-box h3{margin-bottom:6px}
+  .form-box p{color:var(--grey);font-size:14.5px;margin-bottom:18px}
+  .form-box label{display:block;font-size:13.5px;font-weight:600;margin-bottom:5px;color:var(--navy)}
+  .form-box input,.form-box select{width:100%;padding:11px 12px;border:1px solid var(--border);border-radius:6px;margin-bottom:14px;font-family:inherit;font-size:15px}
+  .form-box .btn{width:100%;text-align:center;border:0;cursor:pointer}
+
+  footer{background:var(--navy-dark);color:#9db4c9;font-size:14px}
+  footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;padding-top:22px;padding-bottom:22px}
+  footer a{color:#dce8f3}
+
+  .wa-float{position:fixed;right:20px;bottom:20px;background:#25d366;color:#fff;width:56px;height:56px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:27px;box-shadow:0 8px 22px rgba(0,0,0,.25);z-index:60}
+
+  @media(max-width:900px){
+    .dest-grid{grid-template-columns:repeat(2,1fr)}
+    .serv-grid{grid-template-columns:1fr 1fr}
+    .steps{grid-template-columns:repeat(2,1fr)}
+    .about-grid,.why-grid,.contact-grid{grid-template-columns:1fr}
+    .hero h1{font-size:34px}
+    nav{display:none;position:absolute;top:100%;left:0;right:0;background:#fff;border-bottom:1px solid var(--border);padding:14px 20px}
+    nav.open{display:block}
+    nav ul{flex-direction:column;gap:12px}
+    .menu-btn{display:block}
+    header .wrap{position:relative}
+    .btn-head{display:none}
+  }
+  @media(max-width:560px){
+    .serv-grid{grid-template-columns:1fr}
+    .dest-grid{grid-template-columns:1fr 1fr}
+    .hero .wrap{padding-top:60px;padding-bottom:60px}
+  }
+</style>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="wrap">
+    <div>📍 PAF Road, Mianwali, Punjab</div>
+    <div class="tb-right">
+      <span>Mon – Sat: 9:00 AM – 6:00 PM</span>
+      <span>Call us: <a href="tel:+923273280009">0327 3280009</a></span>
+    </div>
+  </div>
+</div>
+
+<header>
+  <div class="wrap">
+    <a class="brand" href="#top">
+      <img src="assets/logo.webp" alt="Innova Education Consultant logo">
+      <span>
+        <span class="bname">INNOVA</span><br>
+        <span class="bsub">Education Consultant · Mianwali</span>
+      </span>
+    </a>
+    <button class="menu-btn" onclick="document.querySelector('nav').classList.toggle('open')" aria-label="Menu">☰</button>
+    <nav>
+      <ul>
+        <li><a href="#about">About Us</a></li>
+        <li><a href="#destinations">Destinations</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#process">Process</a></li>
+        <li><a href="#faq">FAQs</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+    <a class="btn btn-gold btn-head" href="#contact">Free Consultation</a>
+  </div>
+</header>
+
+<div class="hero" id="top">
+  <div class="wrap">
+    <div class="kicker">Study Abroad Consultants — Mianwali</div>
+    <h1>Your dream university is closer than you <span>think.</span></h1>
+    <p>Innova Education Consultant's Mianwali campus helps local students get admitted to universities in the UK, Cyprus, USA, Canada, Australia, South Korea, China and across Europe — with honest guidance at every step, from your first counselling session to your visa approval.</p>
+    <div class="cta-row">
+      <a class="btn btn-gold" href="#contact">Book a Free Consultation</a>
+      <a class="btn btn-outline" href="#destinations">Explore Destinations</a>
+    </div>
+    <div class="mini">Admissions open for upcoming intakes · Options available <b>with and without IELTS</b></div>
+  </div>
+</div>
+
+<div class="strip">
+  <div class="wrap">
+    <span>Free first consultation</span>
+    <span>Scholarship guidance</span>
+    <span>Complete visa file preparation</span>
+    <span>Pre-departure support</span>
+  </div>
+</div>
+
+<section id="about">
+  <div class="wrap">
+    <div class="about-grid">
+      <div class="about-txt">
+        <div class="sec-head" style="margin-bottom:18px">
+          <div class="tag">About Us</div>
+          <h2>Mianwali's own door to the world's universities</h2>
+        </div>
+        <p>Innova Education Consultant (SMC-Pvt) Ltd has been guiding Pakistani students toward international universities since 2020. Our Mianwali campus brings the same trusted consultancy to your own city — no need to travel to Faisalabad or Lahore for proper guidance.</p>
+        <p>Whether you have just finished your intermediate, completed a bachelor's degree, or are planning ahead with your family, our counsellors sit with you, understand your grades, budget and goals, and map out a realistic route abroad.</p>
+        <ul>
+          <li>Personal, one-to-one counselling in Mianwali</li>
+          <li>Applications to universities across 8+ countries</li>
+          <li>Guidance for scholarships and affordable study options</li>
+          <li>End-to-end support — admission, visa and departure</li>
+        </ul>
+        <a class="btn btn-teal" href="#contact">Visit Our Office</a>
+      </div>
+      <img src="assets/student.jpg" alt="Student planning her studies abroad">
+    </div>
+  </div>
+</section>
+
+<section id="destinations" class="alt">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="tag">Study Destinations</div>
+      <h2>Choose your destination — we'll take you there</h2>
+      <p>Every country has different costs, requirements and opportunities. We help you compare honestly and pick the destination that actually fits your profile and your family's budget.</p>
+    </div>
+    <div class="dest-grid">
+      <div class="dest"><img src="assets/uk.jpg" alt="United Kingdom"><div class="dlabel">United Kingdom<small>Top-ranked universities, 2-year post-study work route</small></div></div>
+      <div class="dest"><img src="assets/cyprus.jpg" alt="Cyprus"><div class="dlabel">Cyprus<small>Affordable fees, easy visa process, European degree</small></div></div>
+      <div class="dest"><img src="assets/usa.jpg" alt="United States"><div class="dlabel">United States<small>World-leading universities and research opportunities</small></div></div>
+      <div class="dest"><img src="assets/canada.jpg" alt="Canada"><div class="dlabel">Canada<small>Quality education with pathways to settle</small></div></div>
+      <div class="dest"><img src="assets/australia.jpg" alt="Australia"><div class="dlabel">Australia<small>Globally recognised degrees and student work rights</small></div></div>
+      <div class="dest"><img src="assets/korea.jpg" alt="South Korea"><div class="dlabel">South Korea<small>Technology, innovation and scholarship programmes</small></div></div>
+      <div class="dest"><img src="assets/china.jpg" alt="China"><div class="dlabel">China<small>Affordable MBBS and engineering with scholarships</small></div></div>
+      <div class="dest"><img src="assets/europe.jpg" alt="Europe"><div class="dlabel">Europe<small>Low-cost study options across the Schengen region</small></div></div>
+    </div>
+  </div>
+</section>
+
+<section id="services">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="tag">Our Services</div>
+      <h2>Everything handled under one roof</h2>
+      <p>Studying abroad involves dozens of small steps, and one mistake can cost you an intake. Our team manages the whole process with you, step by step.</p>
+    </div>
+    <div class="serv-grid">
+      <div class="serv"><div class="icon">🎓</div><h3>Free Counselling &amp; Assessment</h3><p>We review your academic record, English level and budget, then tell you honestly which countries and universities you qualify for.</p></div>
+      <div class="serv"><div class="icon">🏛️</div><h3>University &amp; Course Selection</h3><p>Shortlisting universities that match your grades, budget and career plans — not just the ones with the biggest names.</p></div>
+      <div class="serv"><div class="icon">📝</div><h3>Application Submission</h3><p>Complete, accurate applications prepared and submitted on time, with all documents checked before they go out.</p></div>
+      <div class="serv"><div class="icon">💰</div><h3>Scholarship Guidance</h3><p>We find the scholarship and discount options you are eligible for and help you apply properly to reduce your total cost.</p></div>
+      <div class="serv"><div class="icon">🛂</div><h3>Visa Filing &amp; Preparation</h3><p>Complete visa file preparation, financial documentation guidance and interview preparation where required.</p></div>
+      <div class="serv"><div class="icon">✈️</div><h3>Pre-Departure Support</h3><p>Help with travel planning, accommodation arrangements and what to expect when you land — so you leave home prepared.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="process" class="alt">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="tag">How It Works</div>
+      <h2>From first visit to visa — in five steps</h2>
+    </div>
+    <div class="steps">
+      <div class="step"><div class="num">1</div><h3>Assessment</h3><p>Visit our office or call us. We assess your profile and discuss your options — free of charge.</p></div>
+      <div class="step"><div class="num">2</div><h3>Choose Destination</h3><p>Together we select the country, university and course that suit you best.</p></div>
+      <div class="step"><div class="num">3</div><h3>Apply</h3><p>We prepare and submit your application and secure your offer letter.</p></div>
+      <div class="step"><div class="num">4</div><h3>Visa Filing</h3><p>Your visa file is prepared carefully and lodged with complete documentation.</p></div>
+      <div class="step"><div class="num">5</div><h3>Fly Out</h3><p>Pre-departure briefing, travel guidance and a confident start abroad.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="why">
+  <div class="wrap">
+    <div class="why-grid">
+      <img src="assets/visa.webp" alt="Student holding his approved visa">
+      <div>
+        <div class="sec-head" style="margin-bottom:24px">
+          <div class="tag">Why Innova</div>
+          <h2>Why students in Mianwali trust us</h2>
+        </div>
+        <div class="why-item"><div class="tick">✓</div><div><h3>Local office, national network</h3><p>Walk into our PAF Road office and speak to a counsellor face to face — backed by Innova's head office team and university partners.</p></div></div>
+        <div class="why-item"><div class="tick">✓</div><div><h3>Honest advice, no false promises</h3><p>If a route is not realistic for your profile, we will tell you — and suggest one that is. Your money and time matter.</p></div></div>
+        <div class="why-item"><div class="tick">✓</div><div><h3>Options with and without IELTS</h3><p>Depending on the country and university, alternative English routes may be available. Ask us what applies to you.</p></div></div>
+        <div class="why-item"><div class="tick">✓</div><div><h3>Support until you settle</h3><p>Our job does not end at the offer letter. We stay with you through the visa, the flight and your first days abroad.</p></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="faq" class="alt">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="tag">FAQs</div>
+      <h2>Questions students ask us</h2>
+    </div>
+    <div class="faq">
+      <details>
+        <summary>Am I eligible to study abroad?</summary>
+        <p>Eligibility depends on your grades, the gap (if any) since your last qualification, your English level and your budget. Bring your documents to our office and our consultants will assess your profile and tell you exactly where you stand — the assessment is free.</p>
+      </details>
+      <details>
+        <summary>Can I apply without IELTS?</summary>
+        <p>For some countries and universities, yes — alternatives such as other English tests, an English proficiency certificate, or an internal university test may be accepted. The right option depends on your destination, so speak to our team before deciding.</p>
+      </details>
+      <details>
+        <summary>Do you help with scholarships?</summary>
+        <p>Yes. Many universities offer partial scholarships and tuition discounts to Pakistani students. We identify the options you qualify for and make sure your scholarship application goes in with your admission application.</p>
+      </details>
+      <details>
+        <summary>How much does your consultancy cost?</summary>
+        <p>Your first consultation and profile assessment at our Mianwali office are completely free. Any charges for application or visa processing are explained clearly in advance — no hidden costs, ever.</p>
+      </details>
+      <details>
+        <summary>How long does the whole process take?</summary>
+        <p>It varies by country and intake — from a few weeks for some destinations to a few months for others. Starting early gives you the best choice of universities and scholarships, so visit us as soon as you start thinking about studying abroad.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="contact">
+  <div class="wrap">
+    <div class="contact-grid">
+      <div>
+        <div class="tag" style="color:var(--gold);font-weight:600;text-transform:uppercase;letter-spacing:1.2px;font-size:13px;margin-bottom:8px">Contact Us</div>
+        <h2 style="font-size:32px;margin-bottom:14px">Visit the Mianwali campus</h2>
+        <p style="margin-bottom:28px;max-width:480px">Walk in for a free consultation, or reach us on call and WhatsApp. We are happy to guide students and parents alike.</p>
+        <div class="c-item"><div class="clabel">Office Address</div>PAF Road, Mianwali, Punjab, Pakistan<br><a href="https://www.google.com/maps/search/?api=1&amp;query=32.582009,71.563458" target="_blank" rel="noopener">Open in Google Maps →</a></div>
+        <div class="c-item"><div class="clabel">Phone / WhatsApp</div><a href="tel:+923273280009">+92 327 3280009</a></div>
+        <div class="c-item"><div class="clabel">UAN</div><a href="tel:+923111432111">03 111 432 111</a></div>
+        <div class="c-item"><div class="clabel">Email</div><a href="mailto:apply@innovaconsultant.com">apply@innovaconsultant.com</a></div>
+        <div class="c-item"><div class="clabel">Office Hours</div>Monday – Saturday: 9:00 AM – 6:00 PM</div>
+        <div class="c-item"><div class="clabel">Follow Us</div><a href="https://www.instagram.com/innovamianwali" target="_blank" rel="noopener">Instagram — @innovamianwali</a></div>
+      </div>
+      <div class="form-box">
+        <h3>Book a Free Consultation</h3>
+        <p>Fill this in and send — it opens WhatsApp with your details ready, and our team will take it from there.</p>
+        <form onsubmit="return sendWhatsApp(event)">
+          <label for="fname">Full Name</label>
+          <input id="fname" type="text" placeholder="e.g. Muhammad Ahmad" required>
+          <label for="fphone">Phone Number</label>
+          <input id="fphone" type="tel" placeholder="03xx xxxxxxx" required>
+          <label for="fcountry">Country of Interest</label>
+          <select id="fcountry">
+            <option>United Kingdom</option>
+            <option>Cyprus</option>
+            <option>United States</option>
+            <option>Canada</option>
+            <option>Australia</option>
+            <option>South Korea</option>
+            <option>China</option>
+            <option>Europe</option>
+            <option>Not sure yet</option>
+          </select>
+          <label for="fqual">Last Qualification</label>
+          <select id="fqual">
+            <option>Matric</option>
+            <option>Intermediate (FA/FSc)</option>
+            <option>Bachelor's Degree</option>
+            <option>Master's Degree</option>
+          </select>
+          <button class="btn btn-teal" type="submit">Send via WhatsApp</button>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div>© 2026 Innova Education Consultant (SMC-Pvt) Ltd — Mianwali Campus</div>
+    <div><a href="#top">Back to top ↑</a></div>
+  </div>
+</footer>
+
+<a class="wa-float" href="https://wa.me/923273280009?text=Assalam-o-Alaikum,%20I%20want%20information%20about%20studying%20abroad." target="_blank" rel="noopener" aria-label="Chat on WhatsApp">💬</a>
+
+<script>
+function sendWhatsApp(e){
+  e.preventDefault();
+  var name=document.getElementById('fname').value.trim();
+  var phone=document.getElementById('fphone').value.trim();
+  var country=document.getElementById('fcountry').value;
+  var qual=document.getElementById('fqual').value;
+  var msg='Assalam-o-Alaikum, I am '+name+'. I want a free consultation about studying abroad.\nCountry of interest: '+country+'\nLast qualification: '+qual+'\nMy phone: '+phone;
+  window.open('https://wa.me/923273280009?text='+encodeURIComponent(msg),'_blank');
+  return false;
+}
+</script>
+</body>
+</html>
